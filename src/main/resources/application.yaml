@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: marketplace
+
+  datasource:
+    name: MKT-Databse
+
+  docker:
+    compose:
+      #Inicia o Container uma única vez, tornando o bootstrap mais rápido
+      lifecycle-management: start_only
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: create
+
+management:
+  endpoint:
+    health:
+      show-details: always
